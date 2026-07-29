@@ -42,6 +42,9 @@ jobs:
           from pathlib import Path
           import re
           block = Path("/tmp/releases.md").read_text().rstrip("\n")
+          lines = block.split("\n")
+          lines.sort(key=lambda l: re.search(r"(\d{4}-\d{2}-\d{2})\s*$", l).group(1) if re.search(r"(\d{4}-\d{2}-\d{2})\s*$", l) else "", reverse=True)
+          block = "\n".join(lines)
           path = Path("README.md")
           text = path.read_text()
           pattern = re.compile(
