@@ -1,6 +1,6 @@
 ### Hey, I'm Stan
 
-I build small, sharp developer tools for macOS, the browser, and the web. Based in Germany.
+I build small, fast tools that fix annoying problems. Native macOS apps, CLI utilities, and web stuff. Based in Germany.
 
 ---
 
