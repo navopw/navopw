@@ -8,6 +8,8 @@ I build small, sharp developer tools for macOS, the browser, and the web. Based 
 
 <!-- releases:start -->
 - [leafblower v1.0.6](https://github.com/navopw/leafblower/releases/tag/v1.0.6) - 2026-07-22
+- [opencode-memory v0.4.4](https://github.com/navopw/opencode-memory/releases/tag/v0.4.4) - 2026-07-29
+- [opencode-notch v0.1.1](https://github.com/navopw/opencode-notch/releases/tag/v0.1.1) - 2026-07-29
 <!-- releases:end -->
 
 #### Stats
