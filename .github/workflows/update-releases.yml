@@ -22,12 +22,17 @@ jobs:
           REPOS=(navopw/leafblower navopw/graphmaid navopw/nicer-tab navopw/opencode-memory navopw/opencode-notch)
           : > /tmp/releases.md
           for repo in "${REPOS[@]}"; do
-            if ! json=$(gh api "repos/${repo}/releases/latest" 2>/dev/null); then
+            name=$(basename "${repo}")
+            if json=$(gh api "repos/${repo}/releases/latest" 2>/dev/null); then
+              tag=$(echo "${json}" | jq -r '.tag_name')
+              date=$(echo "${json}" | jq -r '.published_at | split("T")[0]')
+            elif json=$(gh api "repos/${repo}/tags" 2>/dev/null) && [ "$(echo "${json}" | jq -r 'length')" -gt 0 ]; then
+              tag=$(echo "${json}" | jq -r '.[0].name')
+              sha=$(echo "${json}" | jq -r '.[0].commit.sha')
+              date=$(gh api "repos/${repo}/commits/${sha}" --jq '.commit.committer.date' 2>/dev/null | cut -dT -f1)
+            else
               continue
             fi
-            tag=$(echo "${json}" | jq -r '.tag_name')
-            date=$(echo "${json}" | jq -r '.published_at | split("T")[0]')
-            name=$(basename "${repo}")
             echo "- [${name} ${tag}](https://github.com/${repo}/releases/tag/${tag}) - ${date}" >> /tmp/releases.md
           done
           if [ ! -s /tmp/releases.md ]; then
