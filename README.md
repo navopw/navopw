@@ -12,13 +12,6 @@ I build small, fast software. Native macOS apps, AI-first applications, SaaS pro
 - [leafblower v1.0.6](https://github.com/navopw/leafblower/releases/tag/v1.0.6) - 2026-07-22
 <!-- releases:end -->
 
-#### Stats
-
-<p>
-  <img height="165" src="./assets/stats.svg?v=2" alt="GitHub stats" />
-  <img height="165" src="./assets/top-langs.svg?v=2" alt="Top languages" />
-</p>
-
 #### Stack
 
 ![Skills](https://skillicons.dev/icons?i=ts,swift,go,java,react,nextjs,angular,tailwind,nodejs,bun,express,nestjs,flask,fastapi,spring,postgres,mongodb,redis,sqlite,aws,docker,cloudflare,nginx,vercel,githubactions,apple,linux,pytorch,vscode,figma&perline=10&theme=dark)
