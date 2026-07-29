@@ -19,7 +19,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          REPOS=(navopw/leafblower navopw/graphmaid navopw/nicer-tab)
+          REPOS=(navopw/leafblower navopw/graphmaid navopw/nicer-tab navopw/opencode-memory navopw/opencode-notch)
           : > /tmp/releases.md
           for repo in "${REPOS[@]}"; do
             if ! json=$(gh api "repos/${repo}/releases/latest" 2>/dev/null); then

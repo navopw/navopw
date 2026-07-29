@@ -4,12 +4,6 @@ I build small, sharp developer tools for macOS, the browser, and the web. Based 
 
 ---
 
-#### Now
-
-- Shipping [`leafblower`](https://github.com/navopw/leafblower): native macOS disk analyzer
-- Tinkering with [`graphmaid`](https://github.com/navopw/graphmaid) and [`nicer-tab`](https://github.com/navopw/nicer-tab)
-- Open to OSS collabs
-
 #### Latest releases
 
 <!-- releases:start -->
