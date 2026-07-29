@@ -3,28 +3,28 @@
 <rect width="360" height="256" rx="8" fill="#111111"/>
 <text x="24" y="34" fill="#ffffff" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="16" font-weight="600">Top Languages</text>
 <rect x="24" y="52" width="312" height="10" rx="5" fill="#222222"/>
-<rect x="24.00" y="52" width="129.66" height="10" fill="#3178c6"/>
-<rect x="153.66" y="52" width="101.64" height="10" fill="#F05138"/>
-<rect x="255.30" y="52" width="44.68" height="10" fill="#b07219"/>
-<rect x="299.99" y="52" width="19.47" height="10" fill="#f1e05a"/>
-<rect x="319.45" y="52" width="11.16" height="10" fill="#3572A5"/>
-<rect x="330.61" y="52" width="5.39" height="10" fill="#e34c26"/>
+<rect x="24.00" y="52" width="182.77" height="10" fill="#3178c6"/>
+<rect x="206.77" y="52" width="72.04" height="10" fill="#F05138"/>
+<rect x="278.80" y="52" width="31.67" height="10" fill="#b07219"/>
+<rect x="310.47" y="52" width="13.80" height="10" fill="#f1e05a"/>
+<rect x="324.27" y="52" width="7.91" height="10" fill="#3572A5"/>
+<rect x="332.18" y="52" width="3.82" height="10" fill="#e34c26"/>
 <circle cx="30" cy="84" r="5" fill="#3178c6"/>
 <text x="44" y="88" fill="#c9c9c9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13">TypeScript</text>
-<text x="336" y="88" fill="#ffffff" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600" text-anchor="end">41.6%</text>
+<text x="336" y="88" fill="#ffffff" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600" text-anchor="end">58.6%</text>
 <circle cx="30" cy="110" r="5" fill="#F05138"/>
 <text x="44" y="114" fill="#c9c9c9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13">Swift</text>
-<text x="336" y="114" fill="#ffffff" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600" text-anchor="end">32.6%</text>
+<text x="336" y="114" fill="#ffffff" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600" text-anchor="end">23.1%</text>
 <circle cx="30" cy="136" r="5" fill="#b07219"/>
 <text x="44" y="140" fill="#c9c9c9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13">Java</text>
-<text x="336" y="140" fill="#ffffff" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600" text-anchor="end">14.3%</text>
+<text x="336" y="140" fill="#ffffff" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600" text-anchor="end">10.2%</text>
 <circle cx="30" cy="162" r="5" fill="#f1e05a"/>
 <text x="44" y="166" fill="#c9c9c9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13">JavaScript</text>
-<text x="336" y="166" fill="#ffffff" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600" text-anchor="end">6.2%</text>
+<text x="336" y="166" fill="#ffffff" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600" text-anchor="end">4.4%</text>
 <circle cx="30" cy="188" r="5" fill="#3572A5"/>
 <text x="44" y="192" fill="#c9c9c9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13">Python</text>
-<text x="336" y="192" fill="#ffffff" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600" text-anchor="end">3.6%</text>
+<text x="336" y="192" fill="#ffffff" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600" text-anchor="end">2.5%</text>
 <circle cx="30" cy="214" r="5" fill="#e34c26"/>
 <text x="44" y="218" fill="#c9c9c9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13">HTML</text>
-<text x="336" y="218" fill="#ffffff" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600" text-anchor="end">1.7%</text>
+<text x="336" y="218" fill="#ffffff" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600" text-anchor="end">1.2%</text>
 </svg>
