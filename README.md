@@ -8,7 +8,7 @@ I build small, fast software. Native macOS apps, AI-first applications, SaaS pro
 
 <!-- releases:start -->
 - [opencode-memory v0.4.4](https://github.com/navopw/opencode-memory/releases/tag/v0.4.4) - 2026-07-29
-- [opencode-notch v0.1.1](https://github.com/navopw/opencode-notch/releases/tag/v0.1.1) - 2026-07-29
+- [opencode-notch v0.5.0](https://github.com/navopw/opencode-notch/releases/tag/v0.5.0) - 2026-07-29
 - [leafblower v1.0.6](https://github.com/navopw/leafblower/releases/tag/v1.0.6) - 2026-07-22
 <!-- releases:end -->
 
