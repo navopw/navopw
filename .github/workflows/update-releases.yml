@@ -19,7 +19,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          REPOS=(navopw/leafblower navopw/graphmaid navopw/nicer-tab navopw/opencode-memory navopw/opencode-notch)
+          REPOS=(navopw/leafblower navopw/clockodo-menubar navopw/graphmaid navopw/nicer-tab navopw/opencode-memory navopw/opencode-notch)
           : > /tmp/releases.md
           for repo in "${REPOS[@]}"; do
             name=$(basename "${repo}")
